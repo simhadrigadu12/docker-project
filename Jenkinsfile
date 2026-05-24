@@ -8,7 +8,8 @@ pipeline {
 
             steps {
 
-                git 'https://github.com/simhadrigadu12/docker-project.git'
+                git branch: 'main',
+                url: 'https://github.com/simhadrigadu12/docker-project.git'
 
             }
         }
@@ -36,7 +37,7 @@ pipeline {
 
             steps {
 
-                bat 'docker run -d -p 8080:80 --name docker-container docker-project'
+                bat 'docker run -d -p 9090:80 --name docker-container docker-project'
 
             }
         }
