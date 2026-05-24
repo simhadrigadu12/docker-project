@@ -8,7 +8,7 @@ pipeline {
 
             steps {
 
-                git 'https://github.com/YOURUSERNAME/docker-project.git'
+                git 'https://github.com/simhadrigadu12/docker-project.git'
 
             }
         }
